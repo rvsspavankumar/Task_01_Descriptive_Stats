@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local dataset files (do not commit)
+fb_ads_president_scored_anon 2.csv
+*.csv
